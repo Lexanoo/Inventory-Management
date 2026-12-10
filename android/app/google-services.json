@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40868190106",
+    "project_id": "vanguard-2aff4",
+    "storage_bucket": "vanguard-2aff4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40868190106:android:535574dd682e8299184c23",
+        "android_client_info": {
+          "package_name": "com.example.inventory_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlAax7EQtEifVhW8zoE_XUd0276lhyAVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
